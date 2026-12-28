@@ -69,7 +69,7 @@ SIEM & Security Monitoring
 ---
 
 ## 📫Contact
-- Email: leniz.arancibia@mayor.cl
+- Email: lenizrodrigo13@gmail.com
 
 <!--
 **LenizRodrigo/LenizRodrigo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
