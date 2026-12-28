@@ -6,7 +6,7 @@
 
 ---
 ### 📜 Education & Certifications
-
+- University Technician in Cybersecurity at Universidad Mayor, Chile (In Progress).
 - ISO 27001 Internal Auditor - CertiProf (In Progress).
 - Google IT Support Professional Certificate - Coursera (2026).
 - Junior Cybersecurity Analyst Career Path - Cisco (2025).
