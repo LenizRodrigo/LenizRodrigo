@@ -1,13 +1,13 @@
 ## Hi there, I'm Leniz Rodrigo 👋
 
 ### 👨‍💻About me:
--🎓 Cybersecurity Student.
+🎓 Cybersecurity Student.
 
--🔐 Exploring the vast world of defensive and offensive cybersecurity, as well as governance, risk, compliance, and regulatory frameworks.
+🔐 Exploring the vast world of defensive and offensive cybersecurity, as well as governance, risk, compliance, and regulatory frameworks.
 
--🌐 Learning about operating systems, networking, and programming.
+🌐 Learning about operating systems, networking, and programming.
 
--🚀 Continuously learning and developing new technical skills and exploring emerging technologies.
+🚀 Continuously learning and developing new technical skills and exploring emerging technologies.
   
 ### 🛠️Technical Skills & Tools:
 - Operating Systems: Windows/Linux
