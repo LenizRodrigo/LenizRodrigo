@@ -1,17 +1,23 @@
 ## Hi there, I'm Leniz Rodrigo 👋
 
-### About me:
-- Estudiante / Ciberseguridad
-- Me gustan las redes, la programación y la ciberseguridad
-- Aprendiendo nuevas tecnologías
-- 
-### Stack:
-- Windows
-- Linux
-- Redes
-- Python
+### 👨‍💻About me:
+- 🎓 Estudiante / Ciberseguridad
+- 🔐 Descubriendo el inmenso mundo de la ciberseguridad operativa defensiva/ofensiva y normativa/cumplimiento
+- 🌐 Aprendiendo sobre sistemas operativos, redes y programación
+- 🚀 Aprendizaje y desarrollo constante de nuevas tecnologías y nuevas habilidades
+  
+### 🛠️Technical Skills & Tools:
+- Operating Systems: Windows/Linux
+- Networking & Cybersecurity Tools: Wireshark / Nmap / OWASP ZAP / VirusTotal / ANY.RUN / Shodan / Docker
+- Digital Forensics & Incident Response: WRR y Volatility
+- Python: Basic – Intermediate
+- SIEM & Security Monitoring: Splunk (Basic) y Wazuh (Basic)
 
-## Contacto
+📚 Frameworks, Standards & Regulations
+- Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
+- ISO 27001 / ISO 27035 / CIS Controls v8
+  
+## 📫Contact
 - Email: leniz.arancibia@mayor.cl
 
 <!--
