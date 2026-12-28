@@ -5,6 +5,7 @@
 
 🌐 Currently developing skills in networking, operating systems, cybersecurity tools, and programming.
 
+---
 ### 📜 Certifications & Education
 
 - ISO 27001 Internal Auditor - CertiProf (In Progress).
@@ -45,7 +46,7 @@
 ![Splunk (Basic)](https://img.shields.io/badge/Splunk-64748B?style=flat&logo=splunk&logoColor=white)
 ![Wazuh (Basic)](https://img.shields.io/badge/Wazuh-64748B?style=flat&logoColor=white)
 
----
+
 ---
 ### 📚 Frameworks, Standards & Regulations
 
