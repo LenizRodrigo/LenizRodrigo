@@ -55,7 +55,11 @@
 
 ### 📚 Frameworks, Standards & Regulations
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
-- ISO 27001 / ISO 27035 / CIS Controls v8
+<p>
+  <img src="https://img.shields.io/badge/ISO_27001-30363D?style=flat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ISO_27035-30363D?style=flat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CIS_Controls_v8-30363D?style=flat&logoColor=white"/>
+</p>
 
   
 
