@@ -13,13 +13,13 @@
   
 ### 🛠️Technical Skills & Tools:
 <h4>
-  🟢 Operating Systems: &nbsp;&nbsp;                        
+    Operating Systems: &nbsp;&nbsp;                        
     <img src="https://img.shields.io/badge/Windows-3FB950?style=flat&logo=windows&logoColor=white"/> &nbsp;
     <img src="https://img.shields.io/badge/Linux-3FB950?style=flat&logo=linux&logoColor=white"/>
 </h4>
 
 <h4>
-  🔵 Networking & Cybersecurity Tools
+    Networking & Cybersecurity Tools
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Wireshark-58A6FF?style=flat&logo=wireshark&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nmap-58A6FF?style=flat&logoColor=white"/>
@@ -31,20 +31,20 @@
 </h4>
 
 <h4>
-  🟠 Digital Forensics & Incident Response
+    Digital Forensics & Incident Response
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/WRR-F0883E?style=flat&logoColor=white"/> &nbsp;
   <img src="https://img.shields.io/badge/Volatility-F0883E?style=flat&logoColor=white"/>
 </h4>
 
 <h4>
-  🟡 Python
+    Python
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Basic_--_Intermediate-F1C40F?style=flat&logo=python&logoColor=white"/>
 </h4>
 
 <h4>
-  🟣 SIEM & Security Monitoring
+    SIEM & Security Monitoring
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Splunk_Basic-A371F7?style=flat&logo=splunk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Wazuh_Basic-A371F7?style=flat&logoColor=white"/>
