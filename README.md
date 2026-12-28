@@ -38,7 +38,7 @@ Digital Forensics & Incident Response
 
 Programming
 
-![Python (Basic -Intermediate)](https://img.shields.io/badge/Python-Basic-Intermediate-475569?style=flat&logo=python&logoColor=white)
+![Python (Basic -Intermediate)](https://img.shields.io/badge/Python-Intermediate-475569?style=flat&logo=python&logoColor=white)
 
 SIEM & Security Monitoring
 
