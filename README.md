@@ -8,6 +8,8 @@
 🌐 Learning about operating systems, networking, and programming.
 
 🚀 Continuously learning and developing new technical skills and exploring emerging technologies.
+
+
   
 ### 🛠️Technical Skills & Tools:
 <h4>
@@ -47,11 +49,15 @@
   <img src="https://img.shields.io/badge/Splunk_Basic-A371F7?style=flat&logo=splunk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Wazuh_Basic-A371F7?style=flat&logoColor=white"/>
 </h4>
-- SIEM & Security Monitoring: Splunk (Basic) y Wazuh (Basic)
 
-📚 Frameworks, Standards & Regulations
+
+
+
+### 📚 Frameworks, Standards & Regulations
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
 - ISO 27001 / ISO 27035 / CIS Controls v8
+
+  
 
 ### 📜 Certifications & Education
 
