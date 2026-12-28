@@ -20,16 +20,18 @@
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
 - ISO 27001 / ISO 27035 / CIS Controls v8
 
-### 📜Certificaciones y formación:
-- ISO 27001 Auditor Interno - Certiprof (En curso).
-- Certificado Soporte IT de Google - Coursera (2026).
-- Junior Cybersecurity Analyst Career Path - Cisco (2025).
-- Certificado Carrera de Ciberseguridad de Google - Coursera (2024).
+### 📜 Certifications & Education
 
-### 📂 Proyectos:
-- Ethical Hacking: 
-- Gestión de Incidentes y Threat Hunting:
-- Análisis Forense Digital: 
+- ISO 27001 Internal Auditor - CertiProf (In Progress).
+- Google IT Support Professional Certificate - Coursera (2026).
+- Junior Cybersecurity Analyst Career Path - Cisco (2025).
+- Google Cybersecurity Professional Certificate - Coursera (2024).
+
+### 📂 Projects
+
+- Ethical Hacking:
+- Incident Management & Threat Hunting:
+- Digital Forensics:
   
 ## 📫Contact
 - Email: leniz.arancibia@mayor.cl
