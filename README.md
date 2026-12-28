@@ -5,7 +5,7 @@
 🌐 Currently developing skills in networking, operating systems, cybersecurity tools, and programming.
 
 ---
-### 📜 Certifications & Education
+### 📜 Education & Certifications
 
 - ISO 27001 Internal Auditor - CertiProf (In Progress).
 - Google IT Support Professional Certificate - Coursera (2026).
