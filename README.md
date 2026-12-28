@@ -11,7 +11,7 @@
   
 ### 🛠️Technical Skills & Tools:
 <h4>
-  🟢 Operating Systems: &nbsp;&nbsp;&nbsp;                        
+  🟢 Operating Systems: &nbsp;&nbsp;                        
     <img src="https://img.shields.io/badge/Windows-3FB950?style=flat&logo=windows&logoColor=white"/>
     <img src="https://img.shields.io/badge/Linux-3FB950?style=flat&logo=linux&logoColor=white"/>
 </h4>
