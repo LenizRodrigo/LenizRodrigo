@@ -32,7 +32,7 @@
 </h4>
 
 <h4>
-    Digital Forensics & Incident Response
+    Digital Forensics
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/WRR-F0883E?style=flat&logoColor=white"/> &nbsp;
   <img src="https://img.shields.io/badge/Volatility-F0883E?style=flat&logoColor=white"/>
