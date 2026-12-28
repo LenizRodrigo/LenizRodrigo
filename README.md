@@ -51,8 +51,8 @@
   <img src="https://img.shields.io/badge/Wazuh_Basic-A371F7?style=flat&logoColor=white"/>
 </h4>
 
-
-
+---
+---
 
 ### 📚 Frameworks, Standards & Regulations
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
@@ -62,8 +62,8 @@
   <img src="https://img.shields.io/badge/CIS_Controls_v8-F5DEB3?style=flat&logoColor=333333"/>
 </p>
 
-  
-
+---  
+---
 ### 📜 Certifications & Education
 
 - ISO 27001 Internal Auditor - CertiProf (In Progress).
@@ -71,12 +71,18 @@
 - Junior Cybersecurity Analyst Career Path - Cisco (2025).
 - Google Cybersecurity Professional Certificate - Coursera (2024).
 
+---
+---
+
 ### 📂 Projects
 
 - Ethical Hacking:
 - Incident Management & Threat Hunting:
 - Digital Forensics:
-  
+
+---
+---
+
 ## 📫Contact
 - Email: leniz.arancibia@mayor.cl
 
