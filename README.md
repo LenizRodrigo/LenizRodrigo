@@ -55,7 +55,6 @@
 ---
 ---
   
-
 ### 📜 Certifications & Education
 
 - ISO 27001 Internal Auditor - CertiProf (In Progress).
