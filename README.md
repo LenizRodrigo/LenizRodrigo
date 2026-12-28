@@ -12,10 +12,21 @@
 ### 🛠️Technical Skills & Tools:
 <h4>
   🟢 Operating Systems: &nbsp;&nbsp;                        
-    <img src="https://img.shields.io/badge/Windows-3FB950?style=flat&logo=windows&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Windows-3FB950?style=flat&logo=windows&logoColor=white"/> &nbsp;
     <img src="https://img.shields.io/badge/Linux-3FB950?style=flat&logo=linux&logoColor=white"/>
 </h4>
 
+<h4>
+  🔵 Networking & Cybersecurity Tools
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Wireshark-58A6FF?style=flat&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-58A6FF?style=flat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OWASP_ZAP-58A6FF?style=flat&logo=owasp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirusTotal-58A6FF?style=flat&logo=virustotal&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ANY.RUN-58A6FF?style=flat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Shodan-58A6FF?style=flat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-58A6FF?style=flat&logo=docker&logoColor=white"/>
+</h4>
 
 - Networking & Cybersecurity Tools: Wireshark / Nmap / OWASP ZAP / VirusTotal / ANY.RUN / Shodan / Docker
 - Digital Forensics & Incident Response: WRR y Volatility
