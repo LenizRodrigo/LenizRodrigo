@@ -1,13 +1,16 @@
 ## Hi there, I'm Leniz Rodrigo 👋
 
 ### 👨‍💻About me:
-🎓 Cybersecurity Student | Universidad Mayor, Chile.
+🎓 Cybersecurity Student at Universidad Mayor, Chile.
+🔐 Interested in Defensive & Offensive Security, Digital Forensics, Incident Response, and Governance, Risk & Compliance (GRC).
+🌐 Currently developing skills in networking, operating systems, cybersecurity tools, and programming.
 
-🔐 Exploring the vast world of defensive and offensive cybersecurity, as well as governance, risk, compliance, and regulatory frameworks.
+### 📜 Certifications & Education
 
-🌐 Learning about operating systems, networking, and programming.
-
-🚀 Continuously learning and developing new technical skills and exploring emerging technologies.
+- ISO 27001 Internal Auditor - CertiProf (In Progress).
+- Google IT Support Professional Certificate - Coursera (2026).
+- Junior Cybersecurity Analyst Career Path - Cisco (2025).
+- Google Cybersecurity Professional Certificate - Coursera (2024).
 
 ---
 ---
@@ -53,17 +56,8 @@
 ![CIS Controls](https://img.shields.io/badge/CIS_Controls-475569?style=flat&logoColor=white)
 
 ---
----
-  
-### 📜 Certifications & Education
+--- 
 
-- ISO 27001 Internal Auditor - CertiProf (In Progress).
-- Google IT Support Professional Certificate - Coursera (2026).
-- Junior Cybersecurity Analyst Career Path - Cisco (2025).
-- Google Cybersecurity Professional Certificate - Coursera (2024).
-
----
----
 
 ### 📂 Projects
 
