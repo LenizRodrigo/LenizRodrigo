@@ -49,7 +49,7 @@ SIEM & Security Monitoring
 ---
 ### 📚 Frameworks, Standards & Regulations
 
-- Chilean Cybersecurity Framework & Data Protection Legislation
+- Chilean Cybersecurity Framework Law (Law No. 21,663) and Chilean Personal Data Protection Law (Law No. 21,719).
 
 ![ISO 27001](https://img.shields.io/badge/ISO_27001-475569?style=flat&logoColor=white)
 ![ISO 27035](https://img.shields.io/badge/ISO_27035-475569?style=flat&logoColor=white)
