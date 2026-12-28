@@ -48,7 +48,7 @@
 
 - Chilean Cybersecurity Framework & Data Protection Legislation
 
-&nbsp;&nbsp;![ISO 27001](https://img.shields.io/badge/ISO_27001-475569?style=flat&logoColor=white)
+![ISO 27001](https://img.shields.io/badge/ISO_27001-475569?style=flat&logoColor=white)
 ![ISO 27035](https://img.shields.io/badge/ISO_27035-475569?style=flat&logoColor=white)
 ![CIS Controls](https://img.shields.io/badge/CIS_Controls-475569?style=flat&logoColor=white)
 
