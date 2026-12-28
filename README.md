@@ -28,9 +28,25 @@
   <img src="https://img.shields.io/badge/Docker-58A6FF?style=flat&logo=docker&logoColor=white"/>
 </h4>
 
-- Networking & Cybersecurity Tools: Wireshark / Nmap / OWASP ZAP / VirusTotal / ANY.RUN / Shodan / Docker
-- Digital Forensics & Incident Response: WRR y Volatility
-- Python: Basic – Intermediate
+<h4>
+  🟠 Digital Forensics & Incident Response
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/WRR-F0883E?style=flat&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Volatility-F0883E?style=flat&logoColor=white"/>
+</h4>
+
+<h4>
+  🟡 Python
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Basic_--_Intermediate-F1C40F?style=flat&logo=python&logoColor=white"/>
+</h4>
+
+<h4>
+  🟣 SIEM & Security Monitoring
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Splunk_Basic-A371F7?style=flat&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh_Basic-A371F7?style=flat&logoColor=white"/>
+</h4>
 - SIEM & Security Monitoring: Splunk (Basic) y Wazuh (Basic)
 
 📚 Frameworks, Standards & Regulations
