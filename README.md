@@ -38,12 +38,12 @@ Digital Forensics & Incident Response
 
 Programming
 
-![Python (Basic -Intermediate)](https://img.shields.io/badge/Python-475569?style=flat&logo=python&logoColor=white)
+![Python (Basic -Intermediate)](https://img.shields.io/badge/Python-Basic-Intermediate-475569?style=flat&logo=python&logoColor=white)
 
 SIEM & Security Monitoring
 
-![Splunk (Basic)](https://img.shields.io/badge/Splunk-64748B?style=flat&logo=splunk&logoColor=white)
-![Wazuh (Basic)](https://img.shields.io/badge/Wazuh-64748B?style=flat&logoColor=white)
+![Splunk (Basic)](https://img.shields.io/badge/Splunk-Basic-64748B?style=flat&logo=splunk&logoColor=white)
+![Wazuh (Basic)](https://img.shields.io/badge/Wazuh-Basic-64748B?style=flat&logoColor=white)
 
 
 ---
