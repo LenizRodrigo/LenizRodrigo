@@ -55,10 +55,10 @@
 
 ### 📚 Frameworks, Standards & Regulations
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
-<p>
-  <img src="https://img.shields.io/badge/ISO_27001-30363D?style=flat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ISO_27035-30363D?style=flat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CIS_Controls_v8-30363D?style=flat&logoColor=white"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/ISO_27001-F5DEB3?style=flat&logoColor=333333"/>
+  <img src="https://img.shields.io/badge/ISO_27035-F5DEB3?style=flat&logoColor=333333"/>
+  <img src="https://img.shields.io/badge/CIS_Controls_v8-F5DEB3?style=flat&logoColor=333333"/>
 </p>
 
   
