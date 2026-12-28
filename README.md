@@ -11,6 +11,39 @@
 
 ---
 ---
+### 🛠️ Technical Skills & Tools
+
+#### Operating Systems
+
+![Windows](https://img.shields.io/badge/Windows-64748B?style=flat&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-64748B?style=flat&logo=linux&logoColor=white)
+
+#### Networking & Cybersecurity Tools
+
+![Wireshark](https://img.shields.io/badge/Wireshark-475569?style=flat&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-475569?style=flat&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-475569?style=flat&logo=owasp&logoColor=white)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-475569?style=flat&logo=virustotal&logoColor=white)
+![Any.Run](https://img.shields.io/badge/ANY.RUN-475569?style=flat&logoColor=white)
+![Shodan](https://img.shields.io/badge/Shodan-475569?style=flat&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-475569?style=flat&logo=docker&logoColor=white)
+
+#### Digital Forensics & Incident Response
+
+![WRR](https://img.shields.io/badge/WRR-64748B?style=flat&logoColor=white)
+![Volatility](https://img.shields.io/badge/Volatility-64748B?style=flat&logoColor=white)
+
+#### Programming
+
+![Python](https://img.shields.io/badge/Python-475569?style=flat&logo=python&logoColor=white)
+
+#### SIEM & Security Monitoring
+
+![Splunk](https://img.shields.io/badge/Splunk-64748B?style=flat&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-64748B?style=flat&logoColor=white)
+
+---
+---
   
 ### 🛠️Technical Skills & Tools:
 <h4>
