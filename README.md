@@ -16,7 +16,7 @@
 ---
 ### 🛠️ Technical Skills & Tools
 
-#### Operating Systems
+Operating Systems
 
 ![Windows](https://img.shields.io/badge/Windows-64748B?style=flat&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-64748B?style=flat&logo=linux&logoColor=white)
