@@ -21,7 +21,7 @@ Operating Systems
 ![Windows](https://img.shields.io/badge/Windows-64748B?style=flat&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-64748B?style=flat&logo=linux&logoColor=white)
 
-#### Networking & Cybersecurity Tools
+Networking & Cybersecurity Tools
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-475569?style=flat&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-475569?style=flat&logoColor=white)
@@ -31,16 +31,16 @@ Operating Systems
 ![Shodan](https://img.shields.io/badge/Shodan-475569?style=flat&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-475569?style=flat&logo=docker&logoColor=white)
 
-#### Digital Forensics & Incident Response
+Digital Forensics & Incident Response
 
 ![WRR](https://img.shields.io/badge/WRR-64748B?style=flat&logoColor=white)
 ![Volatility](https://img.shields.io/badge/Volatility-64748B?style=flat&logoColor=white)
 
-#### Programming
+Programming
 
 ![Python (Basic -Intermediate)](https://img.shields.io/badge/Python-475569?style=flat&logo=python&logoColor=white)
 
-#### SIEM & Security Monitoring
+SIEM & Security Monitoring
 
 ![Splunk (Basic)](https://img.shields.io/badge/Splunk-64748B?style=flat&logo=splunk&logoColor=white)
 ![Wazuh (Basic)](https://img.shields.io/badge/Wazuh-64748B?style=flat&logoColor=white)
