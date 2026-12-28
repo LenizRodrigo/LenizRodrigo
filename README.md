@@ -10,11 +10,7 @@
 🚀 Continuously learning and developing new technical skills and exploring emerging technologies.
   
 ### 🛠️Technical Skills & Tools:
-- Operating Systems:
-<p>
-  <img src="https://img.shields.io/badge/Windows-3FB950?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-3FB950?style=for-the-badge&logo=linux&logoColor=white"/>
-</p>
+- Operating Systems: Windows/Linux
 - Networking & Cybersecurity Tools: Wireshark / Nmap / OWASP ZAP / VirusTotal / ANY.RUN / Shodan / Docker
 - Digital Forensics & Incident Response: WRR y Volatility
 - Python: Basic – Intermediate
