@@ -1,7 +1,7 @@
 ## Hi there, I'm Leniz Rodrigo 👋
 
 ### 👨‍💻About me:
-🎓 Cybersecurity Student.
+🎓 Cybersecurity Student | Universidad Mayor, Chile.
 
 🔐 Exploring the vast world of defensive and offensive cybersecurity, as well as governance, risk, compliance, and regulatory frameworks.
 
@@ -19,6 +19,17 @@
 📚 Frameworks, Standards & Regulations
 - Ley Marco de Ciberseguridad (Chile) / Ley Protección de Datos Personales (Chile)
 - ISO 27001 / ISO 27035 / CIS Controls v8
+
+### 📜Certificaciones y formación:
+- ISO 27001 Auditor Interno - Certiprof (En curso).
+- Certificado Soporte IT de Google - Coursera (2026).
+- Junior Cybersecurity Analyst Career Path - Cisco (2025).
+- Certificado Carrera de Ciberseguridad de Google - Coursera (2024).
+
+### 📂 Proyectos:
+- Ethical Hacking: 
+- Gestión de Incidentes y Threat Hunting:
+- Análisis Forense Digital: 
   
 ## 📫Contact
 - Email: leniz.arancibia@mayor.cl
