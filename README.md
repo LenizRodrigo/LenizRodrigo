@@ -2,7 +2,7 @@
 
 ### About me: 🎓 Cybersecurity Student at Universidad Mayor, Chile.
 🔐 Interested in Defensive & Offensive Security, Digital Forensics, Incident Response, and Governance, Risk & Compliance (GRC).
-🌐 Currently developing skills in networking, operating systems, cybersecurity tools, and programming.
+🌐 Currently developing skills in cybersecurity tools, networking and operating systems.
 
 ---
 ### 📜 Education & Certifications
