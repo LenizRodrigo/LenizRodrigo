@@ -68,7 +68,7 @@ SIEM & Security Monitoring
 ---
 
 ## 📫Contact
-- Email: lenizrodrigo13@gmail.com
+- Email: leniz.rodrigo.cyber@gmail.com
 - Phone: [Available in CV](https://github.com/LenizRodrigo/CV/blob/main/CV_LenizArancibia.pdf)
 
 <!--
