@@ -58,12 +58,11 @@ SIEM & Security Monitoring
 ---
 --- 
 
-
 ### 📂 Projects
-
-- Ethical Hacking: https://github.com/LenizRodrigo/Ethical-Hacking
-- Incident Management & Threat Hunting: https://github.com/LenizRodrigo/Incident-Management-Threat-Hunting
-- Digital Forensics: https://github.com/LenizRodrigo/Digital-Forensics
+- [Ethical Hacking](https://github.com/LenizRodrigo/Ethical-Hacking)
+- [Threat Hunting](https://github.com/LenizRodrigo/Threat-Hunting)
+- [Digital Forensics](https://github.com/LenizRodrigo/Digital-Forensics)
+- [GRC](https://github.com/LenizRodrigo/GRC)
 
 ---
 ---
