@@ -69,7 +69,7 @@ SIEM & Security Monitoring
 
 ## 📫Contact
 - Email: lenizrodrigo13@gmail.com
-- Phone: [Available in CV](https://github.com/LenizRodrigo/CV/blob/main/2026122300081028.pdf)
+- Phone: [Available in CV](https://github.com/LenizRodrigo/CV/blob/main/CV_2026122300081028.pdf)
 
 <!--
 **LenizRodrigo/LenizRodrigo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
